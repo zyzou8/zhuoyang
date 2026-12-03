@@ -5,11 +5,13 @@ import Publications from '../components/Publications';
 import Awards from '../components/Awards';
 import ResearchTracker from '../components/ResearchTracker';
 import ResearchInterests from '../components/ResearchInterests';
-import { FaEnvelope, FaGithub, FaLinkedin, FaFilePdf } from 'react-icons/fa';
+import { FaEnvelope, FaGithub, FaLinkedin, FaFilePdf, FaFilePowerpoint } from 'react-icons/fa';
 import { SiGooglescholar } from 'react-icons/si';
 import { getAssetPath } from '../utils/assetPath';
 
 const NEWS = [
+  { date: "Dec 2026", text: "Passed my PhD comprehensive exam (Dec 2) with the talk \"Reshaping Academic Research with AI\". Many thanks to my advisor, Prof. Wenpeng Yin, and to all my collaborators.", link: "https://pennstateoffice365-my.sharepoint.com/:p:/g/personal/zbz5399_psu_edu/IQBX5p45CmqoSLNRWOJQDIs9AY6lhEJyadOaz4b4akdfok0?e=Ipw1vY" },
+  { date: "Dec 2026", text: "M2-Verify accepted to the EACL 2027 main conference.", link: "https://arxiv.org/abs/2604.01306" },
   { date: "Oct 2026", text: "Received the ICDS Rising Researcher Award (ICDS_RR26_030179) from Penn State's Institute for Computational and Data Sciences." },
   { date: "Oct 2026", text: "New preprint: Who Wrote It Is Not Enough — Detecting Who Contributed the Insight.", link: "https://arxiv.org/abs/2610.07365" },
   { date: "Aug 2026", text: "Awarded the Workday AI PhD Fellowship ($100,000 grant)." },
@@ -44,7 +46,7 @@ export default function Home() {
                 />
               </div>
               <h1 className="text-2xl font-bold text-gray-800 text-center">Zhuoyang Zou</h1>
-              <p className="text-gray-600 text-center mt-2 font-medium">PhD Student</p>
+              <p className="text-gray-600 text-center mt-2 font-medium">PhD Candidate</p>
               <p className="text-gray-600 text-center text-sm">Computer Science</p>
               <p className="text-gray-600 text-center text-sm">Pennsylvania State University</p>
             </div>
@@ -98,6 +100,16 @@ export default function Home() {
                 <FaFilePdf style={{ color: '#E53E3E' }} className="mr-3 flex-shrink-0" size={18} />
                 <span className="text-sm font-medium">CV / Resume</span>
               </a>
+
+              <a
+                href="https://pennstateoffice365-my.sharepoint.com/:p:/g/personal/zbz5399_psu_edu/IQBX5p45CmqoSLNRWOJQDIs9AY6lhEJyadOaz4b4akdfok0?e=Ipw1vY"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center text-gray-600 hover:text-gray-900 transition-colors"
+              >
+                <FaFilePowerpoint style={{ color: '#D24726' }} className="mr-3 flex-shrink-0" size={18} />
+                <span className="text-sm font-medium">Research Talk Slides</span>
+              </a>
             </div>
 
             {/* News */}
@@ -145,7 +157,7 @@ export default function Home() {
             <h2 className="text-2xl font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">About Me</h2>
             <div className="space-y-4 text-gray-700 leading-relaxed">
               <p>
-                I am a PhD student in Computer Science at Pennsylvania State University, working under the supervision of{' '}
+                I am a PhD candidate in Computer Science at Pennsylvania State University, working under the supervision of{' '}
                 <a
                   href="https://www.wenpengyin.org/home"
                   target="_blank"
@@ -154,7 +166,7 @@ export default function Home() {
                 >
                   Prof. Wenpeng Yin
                 </a>
-                . My research focuses on advancing Large Language Models (LLMs), with an emphasis on multi-agent collaboration and deep reasoning capabilities for scientific and healthcare applications.
+                . My research studies how AI is reshaping academic research: how Large Language Models (LLMs) can help researchers do better work, and how to protect the quality, credit, and ownership of research when AI is involved.
               </p>
               <p>
                 Previously, I completed my Master's degree in Artificial Intelligence at Northwestern University and my Bachelor's in Computer Science at The Chinese University of Hong Kong, where I worked on computer vision and surgical AI applications.

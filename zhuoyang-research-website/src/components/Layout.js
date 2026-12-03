@@ -5,14 +5,14 @@ import Footer from './Footer';
 import { getAssetPath } from '../utils/assetPath';
 
 const SITE_URL = 'https://zyzou8.github.io/zhuoyang';
-const DEFAULT_TITLE = 'Zhuoyang Zou | PhD Student in Computer Science at Penn State';
+const DEFAULT_TITLE = 'Zhuoyang Zou | PhD Candidate in Computer Science at Penn State';
 const DEFAULT_DESCRIPTION =
-  'Zhuoyang Zou is a Computer Science PhD student at Pennsylvania State University advised by Prof. Wenpeng Yin, ' +
-  'researching large language models (LLMs), multi-agent collaboration, and reasoning for scientific and healthcare applications.';
+  'Zhuoyang Zou is a Computer Science PhD candidate at Pennsylvania State University advised by Prof. Wenpeng Yin, ' +
+  'researching how AI is reshaping academic research: LLM-assisted paper review, insight provenance, and protecting unpublished ideas.';
 const KEYWORDS = [
-  'Zhuoyang Zou', 'Penn State', 'Pennsylvania State University', 'PhD student', 'Computer Science',
+  'Zhuoyang Zou', 'Penn State', 'Pennsylvania State University', 'PhD candidate', 'Computer Science',
   'Large Language Models', 'LLM', 'Multi-agent systems', 'LLM reasoning', 'AI for science',
-  'Scientific peer review', 'AI in healthcare', 'Natural Language Processing', 'NLP', 'Wenpeng Yin',
+  'Scientific peer review', 'Insight provenance', 'Research integrity', 'Idea leakage', 'Natural Language Processing', 'NLP', 'Wenpeng Yin',
 ].join(', ');
 
 // Structured data so search engines can recognize this as Zhuoyang Zou's profile page.
@@ -22,7 +22,7 @@ const PERSON_JSON_LD = {
   name: 'Zhuoyang Zou',
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/profile-photo.jpg`,
-  jobTitle: 'PhD Student in Computer Science',
+  jobTitle: 'PhD Candidate in Computer Science',
   affiliation: { '@type': 'CollegeOrUniversity', name: 'Pennsylvania State University' },
   alumniOf: [
     { '@type': 'CollegeOrUniversity', name: 'Northwestern University' },

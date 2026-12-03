@@ -37,9 +37,9 @@ const publications = [
   {
     title: "M2-Verify: A Large-Scale Multidomain Benchmark for Checking Multimodal Claim Consistency",
     authors: ["A Ansari", "DC Zhang", "Zhuoyang Zou", "W Yin", "D Lee"],
-    venue: "arXiv",
-    venueShort: "arXiv",
-    year: "2026",
+    venue: "EACL 2027",
+    venueShort: "EACL",
+    year: "2027",
     arxiv: "https://arxiv.org/abs/2604.01306",
     pdf: "https://arxiv.org/pdf/2604.01306",
     color: "bg-slate-100 text-slate-700",
@@ -97,6 +97,7 @@ const VENUE_STYLE = {
   arXiv:  { bg: '#334155', text: '#fff' },
   IJROBP: { bg: '#334155', text: '#fff' },
   AI4HE:  { bg: '#334155', text: '#fff' },
+  EACL:   { bg: '#334155', text: '#fff' },
 };
 
 function PaperThumb({ venueShort, year, thumb }) {
