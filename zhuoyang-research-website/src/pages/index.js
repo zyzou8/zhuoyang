@@ -112,30 +112,26 @@ export default function Home() {
               </a>
             </div>
 
-            {/* News */}
-            <div className="mt-6 pt-6 border-t">
-              <h2 className="text-base font-bold text-gray-800 mb-3">News</h2>
-              <ul className="space-y-2.5">
-                {(showAllNews ? NEWS : NEWS.slice(0, NEWS_PREVIEW_COUNT)).map((item, i) => (
-                  <li key={i} className="flex gap-2 items-start text-xs">
-                    <span className="text-gray-400 font-medium w-16 flex-shrink-0 pt-0.5">{item.date}</span>
-                    <span className="text-gray-600 leading-snug">
-                      {item.link ? (
-                        <a href={item.link} target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 hover:underline">{item.text}</a>
-                      ) : item.text}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              {NEWS.length > NEWS_PREVIEW_COUNT && (
-                <button
-                  type="button"
-                  onClick={() => setShowAllNews(!showAllNews)}
-                  className="mt-3 text-xs font-medium text-gray-500 hover:text-gray-900 hover:underline"
-                >
-                  {showAllNews ? 'Show less' : `Show all (${NEWS.length})`}
-                </button>
-              )}
+            {/* About Me */}
+            <div>
+              <h2 className="text-base font-bold text-gray-800 mb-3">About Me</h2>
+              <div className="space-y-3 text-sm text-gray-700 leading-relaxed">
+                <p>
+                  I am a PhD candidate in Computer Science at Pennsylvania State University, working under the supervision of{' '}
+                  <a
+                    href="https://www.wenpengyin.org/home"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-900 hover:underline font-medium"
+                  >
+                    Prof. Wenpeng Yin
+                  </a>
+                  . My research studies how AI is reshaping academic research: how Large Language Models (LLMs) can help researchers do better work, and how to protect the quality, credit, and ownership of research when AI is involved.
+                </p>
+                <p>
+                  Previously, I completed my Master's degree in Artificial Intelligence at Northwestern University and my Bachelor's in Computer Science at The Chinese University of Hong Kong, where I worked on computer vision and surgical AI applications.
+                </p>
+              </div>
             </div>
 
             {/* Education */}
@@ -152,26 +148,30 @@ export default function Home() {
 
         {/* Main content */}
         <div className="md:col-span-2 space-y-6">
-          {/* About Me */}
-          <section id="about" className="bg-white rounded-lg shadow-md p-6">
-            <h2 className="text-2xl font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">About Me</h2>
-            <div className="space-y-4 text-gray-700 leading-relaxed">
-              <p>
-                I am a PhD candidate in Computer Science at Pennsylvania State University, working under the supervision of{' '}
-                <a
-                  href="https://www.wenpengyin.org/home"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-gray-900 hover:underline font-medium"
-                >
-                  Prof. Wenpeng Yin
-                </a>
-                . My research studies how AI is reshaping academic research: how Large Language Models (LLMs) can help researchers do better work, and how to protect the quality, credit, and ownership of research when AI is involved.
-              </p>
-              <p>
-                Previously, I completed my Master's degree in Artificial Intelligence at Northwestern University and my Bachelor's in Computer Science at The Chinese University of Hong Kong, where I worked on computer vision and surgical AI applications.
-              </p>
-            </div>
+          {/* News */}
+          <section id="news" className="bg-white rounded-lg shadow-md p-6">
+            <h2 className="text-2xl font-bold text-gray-800 mb-4 border-b border-gray-200 pb-2">News</h2>
+            <ul className="space-y-3">
+              {(showAllNews ? NEWS : NEWS.slice(0, NEWS_PREVIEW_COUNT)).map((item, i) => (
+                <li key={i} className="flex gap-4 items-start text-sm">
+                  <span className="text-gray-400 font-medium w-20 flex-shrink-0">{item.date}</span>
+                  <span className="text-gray-700 leading-relaxed">
+                    {item.link ? (
+                      <a href={item.link} target="_blank" rel="noopener noreferrer" className="hover:text-gray-900 hover:underline">{item.text}</a>
+                    ) : item.text}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {NEWS.length > NEWS_PREVIEW_COUNT && (
+              <button
+                type="button"
+                onClick={() => setShowAllNews(!showAllNews)}
+                className="mt-4 text-sm font-medium text-gray-500 hover:text-gray-900 hover:underline"
+              >
+                {showAllNews ? 'Show less' : `Show all (${NEWS.length})`}
+              </button>
+            )}
           </section>
 
           {/* Research Interests */}
